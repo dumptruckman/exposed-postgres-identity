@@ -19,5 +19,5 @@ object TableWithWorkaround : IdTable<Int>(TABLE_NAME) {
         .withDefinition("GENERATED ALWAYS AS IDENTITY")
         .databaseGenerated()
         .entityId()
-    override val primaryKey = PrimaryKey(BasicTable.id)
+    override val primaryKey = PrimaryKey(id)
 }
